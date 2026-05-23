@@ -1,0 +1,27 @@
+/* Official Gemini Sparkle Shape & Animation */
+.gemini-sparkle {
+  clip-path: polygon(50% 0%, 55% 45%, 100% 50%, 55% 55%, 50% 100%, 45% 55%, 0% 50%, 45% 45%);
+  background: linear-gradient(135deg, #4285f4 0%, #9b72cb 33%, #d96570 66%, #f4b400 100%);
+  background-size: 200% 200%;
+  animation: sparkle-morph 4s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+@keyframes sparkle-morph {
+  0% { transform: scale(1) rotate(0deg); background-position: 0% 50%; }
+  50% { transform: scale(1.15) rotate(90deg); background-position: 100% 50%; filter: brightness(1.2); }
+  100% { transform: scale(1) rotate(180deg); background-position: 0% 50%; }
+}
+
+/* Deep Ambient Glow for Voice Mode */
+.voice-ambient-bg {
+  background: radial-gradient(circle at 50% 50%, rgba(20, 30, 48, 1) 0%, rgba(0, 0, 0, 1) 100%);
+}
+
+.animate-float-slow {
+  animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-15px); }
+}
